@@ -91,11 +91,12 @@ Walking gait simulations are currently designed and operated through Python.
 - Exploring mechanical architecture
 - Investigating actuation methods
 - Developing simulation and control concepts
+- CAD modeling a 6-legged walking gait
 
 ### Future Work
 
-- CAD modeling
 - Mechanical prototype
+- Walking gait simulation
 - Electronics and actuation
 - Control system implementation
 - Physical testing
